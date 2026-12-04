@@ -1,0 +1,6 @@
+app
+app.exe
+tests
+tests.exe
+*.exe
+expenses.txt
